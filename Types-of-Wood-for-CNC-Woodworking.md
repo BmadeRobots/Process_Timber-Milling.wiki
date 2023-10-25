@@ -27,3 +27,5 @@ Softwood is used to make furniture, but can also be used for doors, window panes
 | Walnut, Black  | 1010  |
 | Beech, American  | 1300  |
 | Oak, White| 1360 |
+
+Table 1: Janka Hardness of Common Woods
