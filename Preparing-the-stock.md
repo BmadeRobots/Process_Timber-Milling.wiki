@@ -29,11 +29,11 @@ In general, two different types of glues are used to create larger blocks of mat
 * Be sure to clean surfaces that will be glued such that they are free of dust, wax, and oils. 
 * Always follow the directions on the glue bottle. 
 * Always consult the MSDS for the glue you are using. 
-### Wood Glue: 
+### Wood Glue
 * Check the label for the specific glue's working time. Some will allow only 5 minutes to put materials together and clamp, others 20 minutes, etc. A longer working time is probably better than a shorter one, especially for large parts, or parts that will be made of several layers.  
 * If wood glue dries before the part is clamped, the part may delaminate during the milling process as wood glue will not bond to dried wood glue. If there is dried wood glue on a surface, it will need to be removed prior to gluing. 
 * Some wood surfaces may require sanding or planing. 
-### Gorilla Glue: 
+### Gorilla Glue
 * Gorilla glue is most often used with polystyrene foam, but can be used with other materials as well. 
 * It requires 24 hours to fully cure.  
 * This adhesive cures rather than dries, and requires water to be present for the reaction to occur. Both surfaces to be glued should be misted with water to aid the curing process.  
