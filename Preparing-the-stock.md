@@ -40,4 +40,13 @@ In general, two different types of glues are used to create larger blocks of mat
 * Gorilla glue expands as it cures, so be sure to sufficiently clamp your material.  
 * Gorilla glue can also be used to mount a single layer of foam to a more rigid material such as MDF or plywood to create a more stable part.  
 
+## Clamp material
+
+To ensure a clean-looking and continuous bond between materials, it is necessary to adequately clamp and/or weight your work while the glue is drying or curing. Some adhesives expand when curing, separating the material with a large, low density glue line. If not done properly, a laminated stack of plywood can fly apart on the mill, wasting time and money, and increasing hazard. Talk to Burton or a [woodshop TA](mailto:woodta@gsd.harvard.edu) about how to do properly clamp the material you are using. 
+Pressure must be applied to the edges as well as the center of the material. To accomplish this, there are several strategies: 
+* sandbags or heavy weighted items may be placed in the center of the work (see image below) 
+* long pieces of plywoodwood may be laid across the material on edge across and clamped on either end to more evenly distribute the load across the face of the material (see image below) 
+* the vacuum clamp may be used for parts that will fit within it 
+* deep-throated cam clamps may be used for some smaller parts, where the depth of the clamp can reach the center of the material from the edge
+
 
