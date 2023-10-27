@@ -1,0 +1,1 @@
+Technical drawings are sometimes used by engineers to communicate specific manufacturing requirements to the machinist. If you are interested in the topic, read this article about [how, when and why to use technical drawings](https://www.hubs.com/knowledge-base/how-prepare-technical-drawing-cnc-machining/).
