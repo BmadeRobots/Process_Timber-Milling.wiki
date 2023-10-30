@@ -27,14 +27,8 @@ Engineered wood, or composite wood, is any type of wood fiber, particle, or stra
 
 | Common Name  | Janka imperial hardness |
 | ------------- | ------------- |
-| Balsa  | 90  |
-| Buckeye, Yellow  | 350  |
-| Willow, Black  | 360  |
 | Pine, Sugar  | 380  |
-| Cottonwood, Eastern  | 430 |
 | Chestnut, American  | 540  |
-| Pine, Red  | 560  |
-| Douglas-Fir, Interior North  | 600  |
 | Birch, Gray  | 760  |
 | Ash, Black | 850  |
 | Cedar, Eastern Red  | 900  |
