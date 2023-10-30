@@ -10,6 +10,15 @@ There are 3 main categories of wood for woodworking: hardwood, softwood and engi
 <br>
 <summary>Hardwood</summary>
 The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
+
+Solid wood materials come in a range range of hardnesses with varying grain qualities, making some varieties easier to work with than others. Generally, we work with hardwoods, rather than softwoods. Commonly used hardwoods include Maple, Walnut, Ash, Basswood, Poplar, Mahogany, and Cherry. As this material is literally a slice of a tree, there are limits to the size of stock that is available. Sold in boards at fine lumber purveyors, this material may be rough sawn or finished or 2 or all 4 faces. To prepare this material for milling, a substantial amount of work will need to take place in the woodshop first, using equipment that requires advanced training.
+
+Not all pieces of lumber are suitable to being made into relatively flat and stable workpieces. Material may have environmental or drying stresses built in that will react badly when it is machined. Time to acclimate to the shop and surfacing (to flatten and stress relieve) in the wood shop may help, but it is not a guarantee. It is best if you know what you are looking for when you go to purchase this material as you could end up with a piece that turns into a pretzel when you start to cut into it on the router. When a piece of hardwood wants to start moving or changing shape, there is very little that you can do to stop it. Trying to mount it to a more stable sacrificial board to hold it flat will simply not work. There is no good way to hold a non-flat piece of material to the vacuum bed of the large CNC router. Talk to Fabrication Lab staff before you proceed down this route and while you prepare your file and material.
+
+* **Advantages**: looks nice, will withstand wear and tear
+* **Disadvantages**: can be expensive, not dimensionally stable, limited sizes, may require expensive cutting tools, milling time is longer than that for * foam
+* **Sources**: available locally at Boulter Plywood, Anderson McQuaid, Longleaf Lumber, Rockler and Home Depot.
+* **Machines**: This material is most suitable for the C.R. Onsrud CNC router, and in limited applications for the AXYZ CNC Router, the Roland CNC mill, and the robots.
 </details>
 
 <details>
