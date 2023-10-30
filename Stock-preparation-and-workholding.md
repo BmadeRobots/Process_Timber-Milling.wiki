@@ -24,7 +24,6 @@ Not all pieces of lumber are suitable to being made into relatively flat and sta
 </details>
 
 <br>
-<br>
 
 <details>
 <br>
@@ -33,7 +32,6 @@ A softwood is a coniferous tree, sometimes known as a gymnosperm. These are typi
 Softwood is used to make furniture, but can also be used for doors, window panes, and paper products. A couple of examples are pine and cedar trees. Table 1 lists 20 common woods with their Janka hardness.
 </details>
 
-<br>
 <br>
 
 <details>
