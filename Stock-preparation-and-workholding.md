@@ -75,7 +75,7 @@ Please review the information on [compression spirals](https://wiki.harvard.edu/
 
 # Preparing the stock
 
-Once you have selected an adequate timber for your project's requirements you need to cut it into a specific dimensions prior to the machining operation. One of the most important considerations as metioned earlier in the general design considerations is to minimize material waste. In order to do so 
+Once you have selected adequate timber for your project's requirements you need to cut it into specific dimensions prior to the machining operation. One of the most important considerations as mentioned earlier in the general design considerations is to minimize material waste. In order to so it's necessary to cut the stock close to the stock dimensions determined in the Fusion360 Setup.
 
 ## Cut material
 
