@@ -8,7 +8,7 @@ There are 3 main categories of wood for woodworking: hardwood, softwood and engi
 
 <details>
 <br>
-<summary>## Hardwood</summary>
+##<summary>Hardwood</summary>
 
 The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
 </details>
