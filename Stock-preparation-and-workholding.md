@@ -15,19 +15,16 @@ The textbook definition of a hardwood tree is an angiosperm, more commonly refer
 <details>
 <br>
 <summary>Softwood</summary>
-
 A softwood is a coniferous tree, sometimes known as a gymnosperm. These are typically less dense than hardwoods and are therefore associated with being easier to machine. Do not let the name fool you: some soft woods are harder than some hardwoods. [Harvey Tool’s Speeds and Feeds Charts](https://www.harveytool.com/resources/speeds-feeds) for its offering of [Material Specific End Mills for Wood](https://www.harveytool.com/products/material-specific-end-mills/wood) are categorized by Janka hardness for this exact reason. Janka hardness is a modified hardness scale with a test specifically designed for classifying types of wood. 
 Softwood is used to make furniture, but can also be used for doors, window panes, and paper products. A couple of examples are pine and cedar trees. Table 1 lists 20 common woods with their Janka hardness.
-
 </details>
 
 <details>
 <br>
 <summary>Engineered woods</summary>
-
 Engineered wood, or composite wood, is any type of wood fiber, particle, or strand material held together with an adhesive or binding agent. Although some of these materials are easier to machine than solid woods, the adhesive holding the material together can be extremely abrasive. This can cause [premature tool wear](https://www.harveyperformance.com/in-the-loupe/8-ways-youre-killing-your-end-mill/) and create difficulties when cnc woodworking. It’s important to note that some types of engineered woods are more difficult to machine than others, specifically those with a higher amount of binding material. These types should be programmed with [less aggressive speeds and feeds](https://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/). For example, medium density fiberboard (MDF) if more difficult to machine than plywood, but much easier to machine than phenolic.
-
 <details>
+
 
 | Common Name  | Janka imperial hardness |
 | ------------- | ------------- |
