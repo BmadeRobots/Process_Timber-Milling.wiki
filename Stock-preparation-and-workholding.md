@@ -6,6 +6,11 @@ It's also worth considering that, as a beginner in CNC machining, you will want 
 
 There are 3 main categories of wood for woodworking: hardwood, softwood and engineered wood. 
 
+<details>
+<summary>Hardwood</summary>
+The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
+</details>
+
 ## Hardwood 
 
 The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
