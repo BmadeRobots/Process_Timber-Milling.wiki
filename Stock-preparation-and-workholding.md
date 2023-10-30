@@ -50,6 +50,8 @@ Table 1: Janka Hardness of Common Woods
 | Pine, Yellow  | 500x300mm  | 21 £/m |
 | Ash  | 500x400mm  | 33.3 £/m |
 
+Table 2: BMade Hub solid timber pricing
+
 </details>
 
 <br>
