@@ -1,6 +1,8 @@
 # Timber selection
 
-There are a wide variety of timber materials to choose from and each has its advantages and disadvantages. Depending on the particular goals for the model or part you are making, some timber will be better suited to the task than others. Both the choice of timber and its preparation can have a large impact on the quality of the model produced. Talk to lab staff beforehand to understand how your choice of timber affects the process and whether it makes sense for what you are trying to do. 
+There are a wide variety of timber materials to choose from and each has its advantages and disadvantages. Depending on the particular goals for the model or part you are making, some timber will be better suited to the task than others. Both the choice of timber and its preparation can have a big impact on the quality of the model produced. Conversely, your choice of timber will affect your tool selection and toolpath strategy (i.e. step down, step over). Talk to BMade staff beforehand to understand how your choice of timber affects the process. It's critical to understand the properties of timber for the design and manufacturing of components for CNC machining.
+
+It's also worth considering that, as a beginner in CNC machining, you will want to purchase your wood cheaply. Cheaper wood grants you the freedom to practice your CNC craft before designing and establishing finished projects you can sell, display or use. Check on the wood scrap materials storage in Bmade for free materials.
 
 There are 3 main categories of wood for woodworking: hardwood, softwood and engineered wood. 
 
