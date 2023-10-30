@@ -4,8 +4,6 @@ There are a wide variety of timber materials to choose from and each has its adv
 
 It's also worth considering that, as a beginner in CNC machining, you will want to purchase your wood cheaply. Cheaper wood grants you the freedom to practice your CNC craft before designing and establishing finished projects you can sell, display or use. Check on the wood scrap materials storage in Bmade for free materials.
 
-There are 3 main categories of wood for woodworking: hardwood, softwood and engineered wood. 
-
 <br>
 
 <details>
@@ -22,7 +20,10 @@ Not all pieces of lumber are suitable to being made into relatively flat and sta
 * **Machines**: This material is most suitable for the C.R. Onsrud CNC router, and in limited applications for the AXYZ CNC Router, the Roland CNC mill, and the robots.
 
 <br>
+
 Solid timber can be further classified into Hardwood and Softwood.
+
+<br>
 
 **Hardwood**: The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
 
@@ -33,9 +34,13 @@ Softwood is used to make furniture, but can also be used for doors, window panes
 <br>
 
 <details>
+
 <br>
+
 <summary>Engineered woods</summary>
+
 Engineered wood, or composite wood, is any type of wood fiber, particle, or strand material held together with an adhesive or binding agent. Although some of these materials are easier to machine than solid woods, the adhesive holding the material together can be extremely abrasive. This can cause [premature tool wear](https://www.harveyperformance.com/in-the-loupe/8-ways-youre-killing-your-end-mill/) and create difficulties when cnc woodworking. It’s important to note that some types of engineered woods are more difficult to machine than others, specifically those with a higher amount of binding material. These types should be programmed with [less aggressive speeds and feeds](https://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/). For example, medium density fiberboard (MDF) if more difficult to machine than plywood, but much easier to machine than phenolic.
+
 </details>
 
 <br>
