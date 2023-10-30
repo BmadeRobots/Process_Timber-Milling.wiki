@@ -41,6 +41,19 @@ Softwood is used to make furniture, but can also be used for doors, window panes
 
 Engineered wood, or composite wood, is any type of wood fiber, particle, or strand material held together with an adhesive or binding agent. Although some of these materials are easier to machine than solid woods, the adhesive holding the material together can be extremely abrasive. This can cause [premature tool wear](https://www.harveyperformance.com/in-the-loupe/8-ways-youre-killing-your-end-mill/) and create difficulties when cnc woodworking. It’s important to note that some types of engineered woods are more difficult to machine than others, specifically those with a higher amount of binding material. These types should be programmed with [less aggressive speeds and feeds](https://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/). For example, medium density fiberboard (MDF) if more difficult to machine than plywood, but much easier to machine than phenolic.
 
+This type of material comes in sheets ranging in thickness from about 1/8" to 1". There are many different types of plywood and other laminated wood products. These types of products may have different grades of finished faces on one side only, on two sides, or on no sides. The inner core layers can also differ significantly. Some products have fewer, thicker layers that contain knots and voids, whereas other products will have equal thickness layers with no voids for all laminations. Some products are not laminated sheets, but laminated chips or strands of wood, instead. The adhesives used in all of these products are abrasive to the cutting tools.
+
+Over time or during particularly long-running surface models, these tools will become dull, generating heat and degrading in their ability to cut well. In extreme cases, dull tools will cause the material to burn and potentially catch fire. Like wood, greater attention must be paid to the cutting tools and cutting parameters. Unlike foam, these materials have a greater likelihood of violently reacting to the milling process, so are less forgiving to work with. Incorrect settings are more likely to lead to broken tools, damage to the model, damage to the machine, and fire. For surface milling, we recommend marine grade Baltic birch plywood as it is made of many thin, higher quality layers than other grades of plywood. To achieve sufficient thickness, it may be necessary to glue multiple sheets of plywood together to form a block.
+
+Material will vary slightly +/- in thickness, affecting the fit of joints and pockets. 3/4" plywood is a nominal size and may be closer to 0.715", so double check measurements with your drawings where it will affect fit and finish. Measure several locations along the edge and use the largest dimension. Additional room (~0.005") may be needed in pockets and joints to allow for expansion and adhesives.
+
+Please review the information on [compression spirals](https://wiki.harvard.edu/confluence/display/fabricationlab/Upcutters%2C+Downcutters%2C+Compression+Cutters) for best results when performing 2D contour and pocket cuts.
+
+**Advantages**: withstands wear and tear, layers create interesting effect (but often distracting), dimensionally stable, can be sanded and painted
+**Disadvantages**: potentially expensive, depending on grade chosen, may require specialized cutting tools, layers may be of different quality and contain knots, heavy, cannot make deep narrow cuts as cutting tools cannot be as long as those that can be used with foam, requires preparation to form thicker blocks from sheets, milling time is longer than that for foam
+**Sources**: available locally at Boulter Plywood and Home Depot
+**Machines**: This material is most suitable for the two CNC routers (AXYZ and C.R.Onsrud), and in limited applications, for the Roland CNC mill and the robots
+
 </details>
 
 <br>
