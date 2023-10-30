@@ -10,8 +10,7 @@ There are 3 main categories of wood for woodworking: hardwood, softwood and engi
 
 <details>
 <br>
-<summary>Hardwood</summary>
-The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
+<summary>Solid timber</summary>
 
 Solid wood materials come in a range range of hardnesses with varying grain qualities, making some varieties easier to work with than others. Generally, we work with hardwoods, rather than softwoods. Commonly used hardwoods include Maple, Walnut, Ash, Basswood, Poplar, Mahogany, and Cherry. As this material is literally a slice of a tree, there are limits to the size of stock that is available. Sold in boards at fine lumber purveyors, this material may be rough sawn or finished or 2 or all 4 faces. To prepare this material for milling, a substantial amount of work will need to take place in the woodshop first, using equipment that requires advanced training.
 
@@ -21,14 +20,13 @@ Not all pieces of lumber are suitable to being made into relatively flat and sta
 * **Disadvantages**: can be expensive, not dimensionally stable, limited sizes, may require expensive cutting tools, milling time is longer than that for * foam
 * **Sources**: available locally at Boulter Plywood, Anderson McQuaid, Longleaf Lumber, Rockler and Home Depot.
 * **Machines**: This material is most suitable for the C.R. Onsrud CNC router, and in limited applications for the AXYZ CNC Router, the Roland CNC mill, and the robots.
-</details>
 
 <br>
+Solid timber can be further classified into Hardwood and Softwood.
 
-<details>
-<br>
-<summary>Softwood</summary>
-A softwood is a coniferous tree, sometimes known as a gymnosperm. These are typically less dense than hardwoods and are therefore associated with being easier to machine. Do not let the name fool you: some soft woods are harder than some hardwoods. [Harvey Tool’s Speeds and Feeds Charts](https://www.harveytool.com/resources/speeds-feeds) for its offering of [Material Specific End Mills for Wood](https://www.harveytool.com/products/material-specific-end-mills/wood) are categorized by Janka hardness for this exact reason. Janka hardness is a modified hardness scale with a test specifically designed for classifying types of wood. 
+**Hardwood**: The textbook definition of a hardwood tree is an angiosperm, more commonly referred to as a broadleaf tree. A few examples would be oak, birch, and maple trees. These types of trees are often used for making high quality furniture, decks, flooring, and construction components.
+
+**Softwood**: A softwood is a coniferous tree, sometimes known as a gymnosperm. These are typically less dense than hardwoods and are therefore associated with being easier to machine. Do not let the name fool you: some soft woods are harder than some hardwoods. [Harvey Tool’s Speeds and Feeds Charts](https://www.harveytool.com/resources/speeds-feeds) for its offering of [Material Specific End Mills for Wood](https://www.harveytool.com/products/material-specific-end-mills/wood) are categorized by Janka hardness for this exact reason. Janka hardness is a modified hardness scale with a test specifically designed for classifying types of wood. 
 Softwood is used to make furniture, but can also be used for doors, window panes, and paper products. A couple of examples are pine and cedar trees. Table 1 lists 20 common woods with their Janka hardness.
 </details>
 
