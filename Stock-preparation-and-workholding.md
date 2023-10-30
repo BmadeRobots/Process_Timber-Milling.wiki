@@ -2,8 +2,6 @@
 
 There are a wide variety of timber materials to choose from and each has its advantages and disadvantages. Depending on the particular goals for the model or part you are making, some timber will be better suited to the task than others. Both the choice of timber and its preparation can have a large impact on the quality of the model produced. Talk to lab staff beforehand to understand how your choice of timber affects the process and whether it makes sense for what you are trying to do. 
 
-## 2.2.1 Types of wood for CNC woodworking
-
 There are 3 main categories of wood for woodworking: hardwood, softwood and engineered wood. 
 
 ### Hardwood 
