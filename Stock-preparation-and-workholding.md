@@ -75,9 +75,11 @@ Please review the information on [compression spirals](https://wiki.harvard.edu/
 
 # Preparing the stock
 
+Once you have selected an adequate timber for your project's requirements you need to cut it into a specific dimensions prior to the machining operation. One of the most important considerations as metioned earlier in the general design considerations is to minimize material waste. In order to do so 
+
 ## Cut material
 
-For flip-milling, include extra material around the extents of your model or part when cutting your material to size (about 2 inches in at least two opposite directions to allow for screw placement). Be sure to include this larger stock size when setting up the stock in Mastercam. 
+For flip-milling, include extra material around the extent of your model or part when cutting your material to size (about 2 inches in at least two opposite directions to allow for screw placement). Be sure to include this larger stock size when setting up the stock in Mastercam. 
 
 ![](https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/cut%20material.png)
 
