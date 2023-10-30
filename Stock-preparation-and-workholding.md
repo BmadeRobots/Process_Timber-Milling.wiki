@@ -44,6 +44,7 @@ Softwood is used to make furniture, but can also be used for doors, window panes
 
 Table 1: Janka Hardness of Common Woods
 
+
 | Timber stock | Dimensions | Prize |
 | ------------- | ------------- | ----------- |
 | Pine, Yellow  | 500x300mm  | 21 £/m |
