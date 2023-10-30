@@ -90,3 +90,8 @@ Pressure must be applied to the edges as well as the center of the material. To 
 * Clamps may be used for some smaller parts, where the depth of the clamp can reach the center of the material from the edge
 
 # Workholding
+
+## Clamps
+## Glue
+## Screws
+## Sacrificial material
