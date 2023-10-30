@@ -23,8 +23,7 @@ Softwood is used to make furniture, but can also be used for doors, window panes
 <br>
 <summary>Engineered woods</summary>
 Engineered wood, or composite wood, is any type of wood fiber, particle, or strand material held together with an adhesive or binding agent. Although some of these materials are easier to machine than solid woods, the adhesive holding the material together can be extremely abrasive. This can cause [premature tool wear](https://www.harveyperformance.com/in-the-loupe/8-ways-youre-killing-your-end-mill/) and create difficulties when cnc woodworking. It’s important to note that some types of engineered woods are more difficult to machine than others, specifically those with a higher amount of binding material. These types should be programmed with [less aggressive speeds and feeds](https://www.harveyperformance.com/in-the-loupe/speeds-and-feeds-101/). For example, medium density fiberboard (MDF) if more difficult to machine than plywood, but much easier to machine than phenolic.
-
-
+</details>
 
 | Common Name  | Janka imperial hardness |
 | ------------- | ------------- |
