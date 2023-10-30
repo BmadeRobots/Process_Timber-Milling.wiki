@@ -6,6 +6,8 @@ It's also worth considering that, as a beginner in CNC machining, you will want 
 
 There are 3 main categories of wood for woodworking: hardwood, softwood and engineered wood. 
 
+
+
 <details>
 <br>
 <summary>Hardwood</summary>
@@ -21,12 +23,18 @@ Not all pieces of lumber are suitable to being made into relatively flat and sta
 * **Machines**: This material is most suitable for the C.R. Onsrud CNC router, and in limited applications for the AXYZ CNC Router, the Roland CNC mill, and the robots.
 </details>
 
+<br>
+<br>
+
 <details>
 <br>
 <summary>Softwood</summary>
 A softwood is a coniferous tree, sometimes known as a gymnosperm. These are typically less dense than hardwoods and are therefore associated with being easier to machine. Do not let the name fool you: some soft woods are harder than some hardwoods. [Harvey Tool’s Speeds and Feeds Charts](https://www.harveytool.com/resources/speeds-feeds) for its offering of [Material Specific End Mills for Wood](https://www.harveytool.com/products/material-specific-end-mills/wood) are categorized by Janka hardness for this exact reason. Janka hardness is a modified hardness scale with a test specifically designed for classifying types of wood. 
 Softwood is used to make furniture, but can also be used for doors, window panes, and paper products. A couple of examples are pine and cedar trees. Table 1 lists 20 common woods with their Janka hardness.
 </details>
+
+<br>
+<br>
 
 <details>
 <br>
