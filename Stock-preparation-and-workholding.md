@@ -29,6 +29,21 @@ Solid timber can be further classified into Hardwood and Softwood.
 
 **Softwood**: A softwood is a coniferous tree, sometimes known as a gymnosperm. These are typically less dense than hardwoods and are therefore associated with being easier to machine. Do not let the name fool you: some soft woods are harder than some hardwoods. [Harvey Tool’s Speeds and Feeds Charts](https://www.harveytool.com/resources/speeds-feeds) for its offering of [Material Specific End Mills for Wood](https://www.harveytool.com/products/material-specific-end-mills/wood) are categorized by Janka hardness for this exact reason. Janka hardness is a modified hardness scale with a test specifically designed for classifying types of wood. 
 Softwood is used to make furniture, but can also be used for doors, window panes, and paper products. A couple of examples are pine and cedar trees. Table 1 lists 20 common woods with their Janka hardness.
+
+| Common Name  | Janka imperial hardness |
+| ------------- | ------------- |
+| Pine, Sugar  | 380  |
+| Chestnut, American  | 540  |
+| Birch, Gray  | 760  |
+| Ash, Black | 850  |
+| Cedar, Eastern Red  | 900  |
+| Cherry, American Black  | 950  |
+| Walnut, Black  | 1010  |
+| Beech, American  | 1300  |
+| Oak, White| 1360 |
+
+Table 1: Janka Hardness of Common Woods
+
 </details>
 
 <br>
@@ -57,20 +72,6 @@ Please review the information on [compression spirals](https://wiki.harvard.edu/
 </details>
 
 <br>
-
-| Common Name  | Janka imperial hardness |
-| ------------- | ------------- |
-| Pine, Sugar  | 380  |
-| Chestnut, American  | 540  |
-| Birch, Gray  | 760  |
-| Ash, Black | 850  |
-| Cedar, Eastern Red  | 900  |
-| Cherry, American Black  | 950  |
-| Walnut, Black  | 1010  |
-| Beech, American  | 1300  |
-| Oak, White| 1360 |
-
-Table 1: Janka Hardness of Common Woods
 
 # Preparing the stock
 
