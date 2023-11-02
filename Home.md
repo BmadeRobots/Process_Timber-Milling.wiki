@@ -1,6 +1,6 @@
 Welcome to the Timber-machining wiki!
 
-This guide will combine theoretical knowledge together with practical knowledge on subtractive manufacturing in an effort to provide a material-informed guide to design and manufacture meaningful an process aware designs using CNC woodworking.
+This guide will weave theoretical and practical knowledge of timber subtractive manufacturing in an effort to provide a material-informed guide to design and manufacture meaningful, process-aware designs using CNC woodworking.
 
 CNC general intro <br>
 https://www.hubs.com/guides/cnc-machining/
