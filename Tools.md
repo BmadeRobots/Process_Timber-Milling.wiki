@@ -1,3 +1,13 @@
+Tools usually fail for a couple of main reasons:
+
+– They get too hot, which softens the tool and results in a dull edge. Tools have a certain maximum speed, called the “[Surface Speed](https://www.cnccookbook.com/what-is-sfm-plus-sfm-to-rpm/)” that governs how fast they can run against a given material. Running too slowly relative to feeds also generates a lot of heat due to Rubbing. This destroys a tool gradually, though gradual can mean a matter of minutes if the tool is hot enough.
+
+– Tools can break because the flutes get too full, the chips have no place to go, and the tool jams and snaps off. This destroys a tool suddenly and is more commonly what beginners see.
+
+– Excessive [Tool Deflection](https://www.cnccookbook.com/afraid-tool-deflection/) or Runout can lead to wear that will eventually break the tool.
+
+A lot else can shorten a tools life–chipped edges in some materials, materials like stainless steel can “work harden” and suddenly become much harder during the cutting process, and some materials like aluminum try to weld themselves to the cutting edge if lubricant or appropriate tool coatings are not used. But, over heating and chip loading are the two main tool life enemies that are directly feeds and speeds related.
+
 # Tool selection
 
 Cutting tool selection will be predicated on the basis of understanding the foregoing properties that are already pre-determined, the expectations of anticipated feed speeds to be achieved (capacity) and cost-efficiency. These all contribute in making the decision of what tooling is most suitable and cost-effective for the job.
