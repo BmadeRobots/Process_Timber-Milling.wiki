@@ -20,7 +20,7 @@ End mills are used in milling applications such as profile milling, tracer milli
 
 ## End mill
 
-## Features of a milling tool
+## Features of an end mill
 
 <img src="https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/End-Mill-Anatomy-768x1024.jpg" align="left" width="300">
 
