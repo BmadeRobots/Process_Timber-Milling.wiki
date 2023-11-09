@@ -12,6 +12,8 @@ A lot else can shorten a tools life–chipped edges in some materials, materials
 
 Cutting tool selection will be predicated on the basis of understanding the foregoing properties that are already pre-determined, the expectations of anticipated feed speeds to be achieved (capacity) and cost-efficiency. These all contribute in making the decision of what tooling is most suitable and cost-effective for the job.
 
+# Types of cutting mills
+
 An end mill is a type of [milling cutter](https://en.wikipedia.org/wiki/Milling_cutter), a [cutting tool](https://en.wikipedia.org/wiki/Cutting) used in industrial [milling](https://en.wikipedia.org/wiki/Milling_machine) applications. It is distinguished from the [drill bit](https://en.wikipedia.org/wiki/Drill_bit) in its application, geometry, and manufacture. While a drill bit can only cut in the axial direction, most milling bits can cut in the radial direction. Not all mills can cut axially; those designed to cut axially are known as end mills.
 
 End mills are used in milling applications such as profile milling, tracer milling, face milling, and plunging.
@@ -37,9 +39,6 @@ Milling cutters come in several shapes and many sizes. There is also a choice of
 * **Coatings:** The right tool coatings can have a great influence on the cutting process by increasing cutting speed and tool life, and improving the surface finish. [Polycrystalline diamond](https://en.wikipedia.org/wiki/Polycrystalline_diamond) (PCD) is an exceptionally hard coating used on cutters that must withstand high abrasive wear. A PCD coated tool may last up to 100 times longer than an uncoated tool. However, the coating cannot be used at temperatures above 600 degrees C, or on ferrous metals. Tools for machining aluminium are sometimes given a coating of [TiAlN](https://en.wikipedia.org/wiki/TiAlN). Aluminium is a relatively sticky metal, and can weld itself to the teeth of tools, causing them to appear blunt. However, it tends not to stick to TiAlN, allowing the tool to be used for much longer in aluminium.
 
 * **Shank:** The shank is the cylindrical (non-fluted) part of the tool which is used to hold and locate it in the tool holder. A shank may be perfectly round, and held by friction, or it may have a Weldon Flat, where a [set screw](https://en.wikipedia.org/wiki/Set_screw), also known as a [grub screw](https://en.wikipedia.org/wiki/Grub_screw), makes contact for increased torque without the tool slipping. The diameter may be different from the diameter of the cutting part of the tool, so that it can be held by a standard tool holder.§ The length of the shank might also be available in different sizes, with relatively short shanks (about 1.5x diameter) called "stub", long (5x diameter), extra long (8x diameter) and extra extra long (12x diameter).
-
-
-## Types of cutting mills
 
 ### Flat end mill vs Ball nose end mill
 
