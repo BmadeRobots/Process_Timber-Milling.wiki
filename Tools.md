@@ -20,7 +20,7 @@ End mills are used in milling applications such as profile milling, tracer milli
 
 ## End mill
 
-## Features of an end mill
+### Features of an end mill
 
 <img src="https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/End-Mill-Anatomy-768x1024.jpg" align="left" width="300">
 
@@ -42,7 +42,7 @@ Milling cutters come in several shapes and many sizes. There is also a choice of
 
 * **Shank:** The shank is the cylindrical (non-fluted) part of the tool which is used to hold and locate it in the tool holder. A shank may be perfectly round, and held by friction, or it may have a Weldon Flat, where a [set screw](https://en.wikipedia.org/wiki/Set_screw), also known as a [grub screw](https://en.wikipedia.org/wiki/Grub_screw), makes contact for increased torque without the tool slipping. The diameter may be different from the diameter of the cutting part of the tool, so that it can be held by a standard tool holder.§ The length of the shank might also be available in different sizes, with relatively short shanks (about 1.5x diameter) called "stub", long (5x diameter), extra long (8x diameter) and extra extra long (12x diameter).
 
-### Flat end mill vs Ball nose end mill
+#### Flat end mill vs Ball nose end mill
 
 Flat End Mills get their name from having a flat bottom all the way across, which then comes at 90 degrees onto our sides. Ball Nose Mills have a radius, a hemisphere, or half of a ball (which is where it gets its name from) to give it a rounded end instead.
 
@@ -57,13 +57,13 @@ We can reduce the size of these cusps by reducing the size of the step over or t
 
 [![](https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/introduction%20to%20milling%20tools.jfif)](https://www.youtube.com/watch?v=yU9QvIp5MwU&list=PLmA_xUT-8UlIgb8kWsg3L5OA2I9JxI1gc&index=2)
 
-## End mill flute geometry
+### End mill flute geometry
 
-### Downcutter vs Upcutter vs Compression
+#### Downcutter vs Upcutter vs Compression
 
 ![](https://github.com/BmadeRobots/Process_Timber-Milling/blob/main/wiki_images/the-three-main-types-of-cuts-myhandtoolscom-191001_download.avif)
 
-### Number of flutes
+#### Number of flutes
 
 Less flutes more adequate for timber, more flutes more adequate for metal
 
