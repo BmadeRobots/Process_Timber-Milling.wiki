@@ -76,7 +76,7 @@ Less flutes more adequate for timber, more flutes more adequate for metal
 <br>
 <details>
 <br>
-<summary>Drills</summary>
+<summary><h2>Drills</h2></summary>
 
 </details>
 
