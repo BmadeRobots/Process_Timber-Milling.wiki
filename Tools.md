@@ -1,6 +1,6 @@
 # Tool selection
 
-There are many types of tools for CNC milling. Each tool type will be adequate for a specific type of operation which in turn corresponds to a specfic feature of a geometry. Therefore it is common practice to use multiple tools within a single job to mill a single geometry. Usually CNC machines come with an automatic tool-changer. Assigning tools to individual operations is done inside Fusion360 when creating a [rake angle](https://github.com/BmadeRobots/Process_Timber-Milling/wiki/3.-CAM#selecting-a-tool).
+There are many types of tools for CNC milling. Each tool type will be adequate for a specific type of operation which in turn corresponds to a specfic feature of a geometry. Therefore it is common practice to use multiple tools within a single job to mill a single geometry. Usually CNC machines come with an automatic tool-changer. Assigning tools to individual operations is done inside Fusion360 when creating a [toolpath](https://github.com/BmadeRobots/Process_Timber-Milling/wiki/3.-CAM#selecting-a-tool).
 
 Cutting tool selection will be predicated on the basis of understanding the foregoing properties that are already pre-determined, the expectations of anticipated feed speeds to be achieved (capacity), and cost-efficiency. These all contribute to making the decision of what tooling is most suitable and cost-effective for the job.
 
