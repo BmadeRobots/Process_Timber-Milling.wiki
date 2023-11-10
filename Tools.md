@@ -1,13 +1,3 @@
-Tools usually fail for a couple of main reasons:
-
-– They get too hot, which softens the tool and results in a dull edge. Tools have a certain maximum speed, called the “[Surface Speed](https://www.cnccookbook.com/what-is-sfm-plus-sfm-to-rpm/)” that governs how fast they can run against a given material. Running too slowly relative to feeds also generates a lot of heat due to Rubbing. This destroys a tool gradually, though gradual can mean a matter of minutes if the tool is hot enough.
-
-– Tools can break because the flutes get too full, the chips have no place to go, and the tool jams and snaps off. This destroys a tool suddenly and is more commonly what beginners see.
-
-– Excessive [Tool Deflection](https://www.cnccookbook.com/afraid-tool-deflection/) or Runout can lead to wear that will eventually break the tool.
-
-A lot else can shorten a tools life–chipped edges in some materials, materials like stainless steel can “work harden” and suddenly become much harder during the cutting process, and some materials like aluminum try to weld themselves to the cutting edge if lubricant or appropriate tool coatings are not used. But, over heating and chip loading are the two main tool life enemies that are directly feeds and speeds related.
-
 # Tool selection
 
 Cutting tool selection will be predicated on the basis of understanding the foregoing properties that are already pre-determined, the expectations of anticipated feed speeds to be achieved (capacity) and cost-efficiency. These all contribute in making the decision of what tooling is most suitable and cost-effective for the job.
@@ -110,3 +100,16 @@ Some common bit materials include the following:
 * **Carbide-tipped:** Since carbide is costly, large-diameter CNC router bits have chunks of carbide brazed to a steel body. You then get the longevity of carbide with the lower cost of a steel core in [such bits](https://www.amazon.com/s?k=cnc+Carbide-tipped+bits&tag=all3dp0c-20).
 Solid tungsten carbide bits: [Tungsten carbide bits](https://www.amazon.com/s?k=cnc+Tungsten+carbide+bits&tag=all3dp0c-20) are made using hard particles of tungsten carbide bound with metallic cobalt. These kinds of bits are super strong and durable, so they remain sharper for a much longer time than HSS bits.
 * **Polycrystalline diamond (PCD) bits:** [These bits](https://www.amazon.com/s?k=cnc+Polycrystalline+diamond+bits&tag=all3dp0c-20) are made up of diamond particles sintered with a binder. The diamond is blended onto a carbide substrate to make an extremely hard and abrasive-resistant bit.
+
+
+## Common tool failures
+
+Tools usually fail for a couple of main reasons:
+
+– They get too hot, which softens the tool and results in a dull edge. Tools have a certain maximum speed, called the “[Surface Speed](https://www.cnccookbook.com/what-is-sfm-plus-sfm-to-rpm/)” that governs how fast they can run against a given material. Running too slowly relative to feeds also generates a lot of heat due to Rubbing. This destroys a tool gradually, though gradual can mean a matter of minutes if the tool is hot enough.
+
+– Tools can break because the flutes get too full, the chips have no place to go, and the tool jams and snaps off. This destroys a tool suddenly and is more commonly what beginners see.
+
+– Excessive [Tool Deflection](https://www.cnccookbook.com/afraid-tool-deflection/) or Runout can lead to wear that will eventually break the tool.
+
+A lot else can shorten a tools life–chipped edges in some materials, materials like stainless steel can “work harden” and suddenly become much harder during the cutting process, and some materials like aluminum try to weld themselves to the cutting edge if lubricant or appropriate tool coatings are not used. But, over heating and chip loading are the two main tool life enemies that are directly feeds and speeds related.
