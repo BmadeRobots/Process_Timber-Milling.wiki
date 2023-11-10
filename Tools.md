@@ -20,7 +20,7 @@ End mills are used in milling applications such as profile milling, tracer milli
 
 <details>
 <br>
-<summary>End mill</summary>
+## <summary>End mill</summary>
 
 ### Features of an end mill
 
