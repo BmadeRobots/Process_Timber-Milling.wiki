@@ -89,7 +89,7 @@ Once you have selected adequate timber for your project's requirements you need 
 
 For flip-milling, include extra material around the extent of your model or part when cutting your material to size (about 2 inches in at least two opposite directions to allow for screw placement). Be sure to include this larger stock size when setting up the stock in Mastercam. 
 
-![](https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/cut%20material.png)
+<img src="https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/cut%20material.png" align="left" width="300">
 
 Depending on which machine is used and the geometry of the part, it may be necessary to secure the material to the router table with screws. In this case, it is best to plan for extra material around the area that is to be milled. The finished product can be later removed with an additional milling operation or with another method in the wood shop. 
  
