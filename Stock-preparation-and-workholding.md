@@ -135,6 +135,8 @@ Pressure must be applied to the edges as well as the center of the material. To 
 * Long pieces of plywoodwood may be laid across the material on edge across and clamped on either end to more evenly distribute the load across the face of the material (see image below) 
 * Clamps may be used for some smaller parts, where the depth of the clamp can reach the center of the material from the edge
 
+# Sacrificial material
+
 # Workholding
 
 ## Clamps
