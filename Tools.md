@@ -79,4 +79,4 @@ Some common bit materials include the following:
 Solid tungsten carbide bits: [Tungsten carbide bits](https://www.amazon.com/s?k=cnc+Tungsten+carbide+bits&tag=all3dp0c-20) are made using hard particles of tungsten carbide bound with metallic cobalt. These kinds of bits are super strong and durable, so they remain sharper for a much longer time than HSS bits.
 * **Polycrystalline diamond (PCD) bits:** [These bits](https://www.amazon.com/s?k=cnc+Polycrystalline+diamond+bits&tag=all3dp0c-20) are made up of diamond particles sintered with a binder. The diamond is blended onto a carbide substrate to make an extremely hard and abrasive-resistant bit.
 
-</br>
+</details>
