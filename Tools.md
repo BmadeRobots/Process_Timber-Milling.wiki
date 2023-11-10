@@ -22,6 +22,27 @@ Cutting tool selection will be predicated on the basis of understanding the fore
 <br>
 <summary><h2>End mill</h2></summary>
 
+<br>
+<br>
+<details>
+<br>
+<summary>Flat end mill</h2></summary>
+</details>
+
+<br>
+<br>
+<details>
+<br>
+<summary>Ball nose end mill</h2></summary>
+</details>
+
+<br>
+<br>
+<details>
+<br>
+<summary>T-slot end mill</h2></summary>
+</details>
+
 An end mill is a type of [milling cutter](https://en.wikipedia.org/wiki/Milling_cutter), a [cutting tool](https://en.wikipedia.org/wiki/Cutting) used in industrial [milling](https://en.wikipedia.org/wiki/Milling_machine) applications. It is distinguished from the [drill bit](https://en.wikipedia.org/wiki/Drill_bit) in its application, geometry, and manufacture. While a drill bit can only cut in the axial direction, most milling bits can cut in the radial direction. Not all mills can cut axially; those designed to cut axially are known as end mills.
 
 End mills are used in milling applications such as profile milling, tracer milling, face milling, and plunging.
