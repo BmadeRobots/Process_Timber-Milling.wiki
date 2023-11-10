@@ -129,7 +129,7 @@ In general, two different types of glues are used to create larger blocks of mat
 
 ## Clamp material
 
-To ensure a clean-looking and continuous bond between materials, it is necessary to adequately clamp and/or weight your work while the glue is drying or curing. Some adhesives expand when curing, separating the material with a large, low density glue line. If not done properly, a laminated stack of plywood can fly apart on the mill, wasting time and money, and increasing hazard. Talk to Burton or a [woodshop TA](mailto:woodta@gsd.harvard.edu) about how to do properly clamp the material you are using. 
+To ensure a clean-looking and continuous bond between materials, it is necessary to adequately clamp and/or weight your work while the glue is drying or curing. Some adhesives expand when curing, separating the material with a large, low density glue line. If not done properly, a laminated stack of plywood can fly apart on the mill, wasting time and money, and increasing hazard. Talk to BMade staff about how to do properly clamp the material you are using. 
 Pressure must be applied to the edges as well as the center of the material. To accomplish this, there are several strategies: 
 * Sandbags or heavy weighted items may be placed in the center of the work (see image below) 
 * Long pieces of plywoodwood may be laid across the material on edge across and clamped on either end to more evenly distribute the load across the face of the material (see image below) 
