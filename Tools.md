@@ -70,7 +70,7 @@ We can reduce the size of these cusps by reducing the size of the step over or t
 #### Number of flutes
 
 Less flutes more adequate for timber, more flutes more adequate for metal
-
+</details>
 <br>
 <details>
 <br>
