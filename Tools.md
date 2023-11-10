@@ -14,7 +14,7 @@ Cutting tool selection will be predicated on the basis of understanding the fore
 
 # Types of cutting mills
 
-<img src="https://github.com/BmadeRobots/Process_Timber-Milling/blob/main/wiki_images/Screenshot%202023-11-10%20165017.png" align="left" width="600">
+<img src="https://github.com/BmadeRobots/Process_Timber-Milling/blob/main/wiki_images/Screenshot%202023-11-10%20165017.png" align="center" width="600">
 
 An end mill is a type of [milling cutter](https://en.wikipedia.org/wiki/Milling_cutter), a [cutting tool](https://en.wikipedia.org/wiki/Cutting) used in industrial [milling](https://en.wikipedia.org/wiki/Milling_machine) applications. It is distinguished from the [drill bit](https://en.wikipedia.org/wiki/Drill_bit) in its application, geometry, and manufacture. While a drill bit can only cut in the axial direction, most milling bits can cut in the radial direction. Not all mills can cut axially; those designed to cut axially are known as end mills.
 
