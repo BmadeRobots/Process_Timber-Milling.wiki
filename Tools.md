@@ -15,7 +15,7 @@ Cutting tool selection will be predicated on the basis of understanding the fore
 # Types of cutting mills
 
 <img src="https://github.com/BmadeRobots/Process_Timber-Milling/blob/main/wiki_images/Screenshot%202023-11-10%20165017.png" align="center" width="600">
-
+<br>
 <details>
 <br>
 <summary>End mill</summary>
@@ -71,7 +71,14 @@ We can reduce the size of these cusps by reducing the size of the step over or t
 
 Less flutes more adequate for timber, more flutes more adequate for metal
 
-## Materials
+<br>
+<details>
+<br>
+<summary>Drills</summary>
+
+</details>
+
+## Tool materials
 
 Some common bit materials include the following:
 
@@ -80,5 +87,3 @@ Some common bit materials include the following:
 * **Carbide-tipped:** Since carbide is costly, large-diameter CNC router bits have chunks of carbide brazed to a steel body. You then get the longevity of carbide with the lower cost of a steel core in [such bits](https://www.amazon.com/s?k=cnc+Carbide-tipped+bits&tag=all3dp0c-20).
 Solid tungsten carbide bits: [Tungsten carbide bits](https://www.amazon.com/s?k=cnc+Tungsten+carbide+bits&tag=all3dp0c-20) are made using hard particles of tungsten carbide bound with metallic cobalt. These kinds of bits are super strong and durable, so they remain sharper for a much longer time than HSS bits.
 * **Polycrystalline diamond (PCD) bits:** [These bits](https://www.amazon.com/s?k=cnc+Polycrystalline+diamond+bits&tag=all3dp0c-20) are made up of diamond particles sintered with a binder. The diamond is blended onto a carbide substrate to make an extremely hard and abrasive-resistant bit.
-
-</details>
