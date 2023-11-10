@@ -18,9 +18,9 @@ An end mill is a type of [milling cutter](https://en.wikipedia.org/wiki/Milling_
 
 End mills are used in milling applications such as profile milling, tracer milling, face milling, and plunging.
 
-<details>
+## <details>
 <br>
-## <summary>End mill</summary>
+<summary>End mill</summary>
 
 ### Features of an end mill
 
