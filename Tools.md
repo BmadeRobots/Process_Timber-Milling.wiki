@@ -15,6 +15,8 @@ Cutting tool selection will be predicated on the basis of understanding the fore
 # Types of cutting mills
 
 <img src="https://github.com/BmadeRobots/Process_Timber-Milling/blob/main/wiki_images/Screenshot%202023-11-10%20165017.png" align="center" width="600">
+
+<br>
 <br>
 <details>
 <br>
