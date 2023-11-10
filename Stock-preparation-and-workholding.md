@@ -1,3 +1,7 @@
+When mentioning “stock” in CNC machining, it can be otherwise known as a “blank” or a “billet”, we are referring to the piece of material (usually metal, plastic or wood), that is loaded into the machine. Your stock material after machining will become the workpiece that you need. Stock materials can come in different shapes and materials. For example, the material may come in the form of plates or blocks (flat, rectangular).
+
+The shape and size of the stock should be chosen according to the final geometry. When possible the stock should be as close to the final geometry as possible in order to minimize the amount of material waste.
+
 # Timber selection
 
 There are a wide variety of timber materials to choose from and each has its advantages and disadvantages. Depending on the particular goals for the model or part you are making, some timber will be better suited to the task than others. Both the choice of timber and its preparation can have a big impact on the quality of the model produced. Conversely, your choice of timber will affect your tool selection and toolpath strategy (i.e. step down, step over). Talk to BMade staff beforehand to understand how your choice of timber affects the process. It's critical to understand the properties of timber for the design and manufacturing of components for CNC machining.
