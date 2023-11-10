@@ -63,7 +63,7 @@ We can reduce the size of these cusps by reducing the size of the step over or t
 
 [![](https://github.com/BmadeRobots/Timber-machining/blob/main/wiki_images/introduction%20to%20milling%20tools.jfif)](https://www.youtube.com/watch?v=yU9QvIp5MwU&list=PLmA_xUT-8UlIgb8kWsg3L5OA2I9JxI1gc&index=2)
 
-### End mill flute geometry
+### Flute geometry
 
 #### Downcutter vs Upcutter vs Compression
 
